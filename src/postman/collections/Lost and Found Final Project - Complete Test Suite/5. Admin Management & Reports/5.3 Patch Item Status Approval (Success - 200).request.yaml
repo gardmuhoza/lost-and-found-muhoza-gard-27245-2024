@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/admin/items/{{lost_item_id}}"
+method: PATCH
+headers:
+  Content-Type: application/json
+  Authorization: Bearer {{jwt_token}}
+body:
+  type: text
+  content: |-
+    {
+      "type": "lost",
+      "status": "approved"
+    }
+order: 3000

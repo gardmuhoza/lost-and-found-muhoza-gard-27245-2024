@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{baseUrl}}/found-items/{{found_item_id}}"
+method: DELETE
+headers:
+  Authorization: Bearer {{jwt_token}}
+order: 5000

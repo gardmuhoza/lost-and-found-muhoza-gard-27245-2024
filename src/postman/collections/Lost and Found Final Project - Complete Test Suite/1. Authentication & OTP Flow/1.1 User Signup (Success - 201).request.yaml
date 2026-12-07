@@ -1,0 +1,18 @@
+$kind: http-request
+url: "{{baseUrl}}/auth/signup"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "email": "alpharukundo001@gmail.com",
+      "firstName": "Gard",
+      "lastName": "Muhoza",
+      "password": "Password123",
+      "phoneNumber": "+250792496085",
+      "address": "Kigali, Rwanda"
+    }
+examples: .resources/1.1 User Signup (Success - 201).resources/examples
+order: 1000

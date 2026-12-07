@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{baseUrl}}/search/found-items?keyword=card&location=Kicukiro"
+method: GET
+queryParams:
+  keyword: card
+  location: Kicukiro
+order: 3000

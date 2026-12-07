@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{baseUrl}}/auth/signup"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "email": "gardmuhoza@gmail.com",
+      "firstName": "Gard",
+      "lastName": "Muhoza",
+      "password": "Password123",
+      "phoneNumber": "+250792496085",
+      "address": "Kigali, Rwanda"
+    }
+order: 2000

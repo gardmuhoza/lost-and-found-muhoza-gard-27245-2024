@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/search/lost-items?keyword=laptop&category=Electronics&location=Kigali"
+method: GET
+queryParams:
+  keyword: laptop
+  category: Electronics
+  location: Kigali
+order: 2000

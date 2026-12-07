@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{baseUrl}}/lost-items"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "title": "Black Dell Laptop",
+      "description": "XPS 13 lost near UNILAK library",
+      "category": "Electronics",
+      "location": "Kigali, Gasabo",
+      "lostDate": "2026-11-12T14:30:00"
+    }
+examples: .resources/2.2 Create Lost Item - Unauthorized (Error - 401).resources/examples
+order: 2000

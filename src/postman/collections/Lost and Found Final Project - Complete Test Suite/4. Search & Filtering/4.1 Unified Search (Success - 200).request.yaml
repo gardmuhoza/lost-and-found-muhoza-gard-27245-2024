@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/search?type=lost&string=laptop&location=Kigali"
+method: GET
+queryParams:
+  type: lost
+  string: laptop
+  location: Kigali
+order: 1000

@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/auth/signin"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "email": "gardmuhoza@gmail.com",
+      "password": "Password123"
+    }
+examples: .resources/1.4 Signin Initial Request (Success - 202).resources/examples
+order: 4000

@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/auth/verify-otp"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "email": "gardmuhoza@gmail.com",
+      "otpCode": "REPLACE_WITH_CONSOLE_OTP"
+    }
+examples: .resources/1.3 Verify Account OTP (Success - 200).resources/examples
+order: 3000

@@ -1,0 +1,22 @@
+$kind: http-request
+url: "{{baseUrl}}/auth/verify-signin-otp"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "email": "gardmuhoza@gmail.com",
+      "otpCode": "REPLACE_WITH_LOGIN_OTP"
+    }
+scripts:
+  - type: afterResponse
+    code: |-
+      const res = pm.response.json();
+      if (res.token) {
+          pm.collectionVariables.set('jwt_token', res.token);
+          console.log('JWT Token successfully captured and saved!');
+      }
+    language: text/javascript
+order: 5000

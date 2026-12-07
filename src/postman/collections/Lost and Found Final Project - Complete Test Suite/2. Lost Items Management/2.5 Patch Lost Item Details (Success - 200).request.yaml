@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/lost-items/{{lost_item_id}}"
+method: PATCH
+headers:
+  Content-Type: application/json
+  Authorization: Bearer {{jwt_token}}
+body:
+  type: text
+  content: |-
+    {
+      "location": "UNILAK Main Cafeteria",
+      "description": "Updated: Has a blue sticker"
+    }
+order: 5000
