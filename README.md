@@ -1,4 +1,4 @@
-# Lost and Found Management System
+# Lost and Found 
 
 **Student Name:** Gard Muhoza  
 **Registration Number:** 27245/2024  
